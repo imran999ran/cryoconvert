@@ -1,0 +1,274 @@
+
+NIST SP 811 factors: 89 of 89 passed, largest difference 0.00041 %
+  Source: NIST SP 811 Appendix B (nist.gov/pml/special-publication-811)
+  PASS  1 in in m (length): got 0.0254, expected 0.0254
+  PASS  1 ft in m (length): got 0.3048, expected 0.3048
+  PASS  1 yd in m (length): got 0.9144, expected 0.9144
+  PASS  1 mi in m (length): got 1609.344, expected 1609.344
+  PASS  1 mil in mm (length): got 0.0254, expected 0.0254
+  PASS  1 µm in m (length): got 0.000001, expected 0.000001
+  PASS  1 in² in m² (area): got 0.00064516, expected 0.00064516
+  PASS  1 ft² in m² (area): got 0.09290304, expected 0.09290304
+  PASS  1 gal in m³ (volume): got 0.0037854118, expected 0.003785412
+  PASS  1 ft³ in m³ (volume): got 0.028316847, expected 0.02831685
+  PASS  1 in³ in m³ (volume): got 0.000016387064, expected 0.00001638706
+  PASS  1 yd³ in m³ (volume): got 0.76455486, expected 0.7645549
+  PASS  1 qt in L (volume): got 0.94635295, expected 0.9463529
+  PASS  1 bbl in m³ (volume): got 0.15898729, expected 0.1589873
+  PASS  1 imp gal in L (volume): got 4.54609, expected 4.54609
+  PASS  1 lb in kg (mass): got 0.45359237, expected 0.4535924
+  PASS  1 oz in g (mass): got 28.349523, expected 28.34952
+  PASS  1 short ton in kg (mass): got 907.18474, expected 907.1847
+  PASS  1 long ton in kg (mass): got 1016.0469, expected 1016.047
+  PASS  1 slug in kg (mass): got 14.593903, expected 14.5939
+  PASS  1 gr in mg (mass): got 64.79891, expected 64.79891
+  PASS  1 lb/ft³ in kg/m³ (density): got 16.018463, expected 16.01846
+  PASS  1 lb/gal in kg/m³ (density): got 119.82643, expected 119.8264
+  PASS  1 lb/in³ in kg/m³ (density): got 27679.905, expected 27679.9
+  PASS  1 lbf in N (force): got 4.4482216, expected 4.448222
+  PASS  1 kip in kN (force): got 4.4482216, expected 4.448222
+  PASS  1 ozf in N (force): got 0.27801385, expected 0.2780139
+  PASS  1 tonf in N (force): got 8896.4432, expected 8896.443
+  PASS  1 kgf in N (force): got 9.80665, expected 9.80665
+  PASS  1 lbf·ft in N·m (torque): got 1.3558179, expected 1.355818
+  PASS  1 lbf·in in N·m (torque): got 0.11298483, expected 0.1129848
+  PASS  1 ozf·in in N·m (torque): got 0.0070615518, expected 0.007061552
+  PASS  1 kgf·m in N·m (torque): got 9.80665, expected 9.80665
+  PASS  1 psi in Pa (dpressure): got 6894.7573, expected 6894.757
+  PASS  1 psf in Pa (dpressure): got 47.880259, expected 47.88026
+  PASS  1 inH₂O in Pa (dpressure): got 249.08891, expected 249.0889
+  PASS  1 ftH₂O in Pa (dpressure): got 2989.0669, expected 2989.067
+  PASS  1 inHg in Pa (dpressure): got 3386.3886, expected 3386.389
+  PASS  1 mmHg in Pa (dpressure): got 133.32239, expected 133.3224
+  PASS  1 mmH₂O in Pa (dpressure): got 9.80665, expected 9.80665
+  PASS  1 psia in kPa (a) (pressure): got 6.8947573, expected 6.894757
+  PASS  1 atm (a) in kPa (a) (pressure): got 101.325, expected 101.325
+  PASS  1 Torr (a) in kPa (a) (pressure): got 0.13332237, expected 0.1333224
+  PASS  1 inHg (a) in kPa (a) (pressure): got 3.3863886, expected 3.386389
+  PASS  1 Δ°F in ΔK (dtemperature): got 0.55555556, expected 0.5555556
+  PASS  1 Δ°R in ΔK (dtemperature): got 0.55555556, expected 0.5555556
+  PASS  1 BTU in J (energy): got 1055.0559, expected 1055.056
+  PASS  1 ft·lbf in J (energy): got 1.3558179, expected 1.355818
+  PASS  1 kWh in MJ (energy): got 3.6, expected 3.6
+  PASS  1 kcal (IT) in J (energy): got 4186.8, expected 4186.8
+  PASS  1 kcal (th) in J (energy): got 4184, expected 4184
+  PASS  1 hp in W (power): got 745.69987, expected 745.6999
+  PASS  1 BTU/hr in W (power): got 0.29307107, expected 0.2930711
+  PASS  1 PS in W (power): got 735.49875, expected 735.4988
+  PASS  1 ton refrig. in W (refrigeration): got 3516.8528, expected 3516.853
+  PASS  1 BTU/hr in W (refrigeration): got 0.29307107, expected 0.2930711
+  PASS  1 lb/hr in kg/s (massflow): got 0.00012599788, expected 0.0001259979
+  PASS  1 lb/min in kg/s (massflow): got 0.0075598728, expected 0.007559873
+  PASS  1 lb/s in kg/s (massflow): got 0.45359237, expected 0.4535924
+  PASS  1 gpm in m³/s (volflow): got 0.000063090196, expected 0.0000630902
+  PASS  1 ft³/min in m³/s (volflow): got 0.00047194744, expected 0.0004719474
+  PASS  1 ft³/s in m³/s (volflow): got 0.028316847, expected 0.02831685
+  PASS  1 ft/min in m/s (velocity): got 0.00508, expected 0.00508
+  PASS  1 ft/s in m/s (velocity): got 0.3048, expected 0.3048
+  PASS  1 mph in m/s (velocity): got 0.44704, expected 0.44704
+  PASS  1 knot in m/s (velocity): got 0.51444444, expected 0.5144444
+  PASS  1 lb/(ft·s) in Pa·s (dynvisc): got 1.4881639, expected 1.488164
+  PASS  1 lb/(ft·hr) in Pa·s (dynvisc): got 0.00041337887, expected 0.0004133789
+  PASS  1 lbf·s/ft² in Pa·s (dynvisc): got 47.880259, expected 47.88026
+  PASS  1 cP in Pa·s (dynvisc): got 0.001, expected 0.001
+  PASS  1 P in Pa·s (dynvisc): got 0.1, expected 0.1
+  PASS  1 ft²/s in m²/s (kinvisc): got 0.09290304, expected 0.09290304
+  PASS  1 ft²/hr in m²/s (kinvisc): got 0.0000258064, expected 0.0000258064
+  PASS  1 cSt in m²/s (kinvisc): got 0.000001, expected 0.000001
+  PASS  1 St in m²/s (kinvisc): got 0.0001, expected 0.0001
+  PASS  1 BTU/(hr·ft·°F) in W/(m·K) (conductivity): got 1.7307347, expected 1.730735
+  PASS  1 BTU·in/(hr·ft²·°F) in W/(m·K) (conductivity): got 0.14422789, expected 0.1442279
+  PASS  1 BTU/(lb·°F) in J/(kg·K) (specificheat): got 4186.8, expected 4186.8
+  PASS  1 BTU/(lb·°R) in J/(kg·K) (entropy): got 4186.8, expected 4186.8
+  PASS  1 BTU/(hr·ft²·°F) in W/(m²·K) (htc): got 5.6782633, expected 5.678263
+  PASS  1 BTU/(s·ft²·°F) in W/(m²·K) (htc): got 20441.748, expected 20441.75
+  PASS  1 BTU/(hr·ft²) in W/m² (heatflux): got 3.1545907, expected 3.154591
+  PASS  1 BTU/(s·ft²) in W/m² (heatflux): got 11356.527, expected 11356.53
+  PASS  1 W/in² in W/m² (heatflux): got 1550.0031, expected 1550.003
+  PASS  1 W/cm² in W/m² (heatflux): got 10000, expected 10000
+  PASS  1 BTU/lb in J/kg (latent): got 2326, expected 2326
+  PASS  1 BTU/lb in J/kg (enthalpy): got 2326, expected 2326
+  PASS  1 kcal/kg in J/kg (enthalpy): got 4186.8, expected 4186.8
+  PASS  1 acre in m² (area): got 4046.8564, expected 4046.873
+
+Temperature and gauge/absolute pressure: 17 of 17 passed, largest difference 1.3e-10 %
+  Source: Follows from the exact definitions (NIST SP 811, 0 °C = 273.15 K = 32 °F, 1 atm = 101 325 Pa)
+  PASS  32 °F in °C: got 5.6843419e-14, expected 0
+  PASS  212 °F in °C: got 100, expected 100
+  PASS  −40 °F in °C: got -40, expected -40
+  PASS  0 K in °F: got -459.67, expected -459.67
+  PASS  70 °F in K: got 294.26111, expected 294.26111
+  PASS  0 °C in °R: got 491.67, expected 491.67
+  PASS  Difference of 180 Δ°F in Δ°C: got 100, expected 100
+  PASS  Difference of 32 Δ°F in Δ°C is not zero: got 17.777778, expected 17.777778
+  PASS  0 psig in psia at 14.696 psia atmosphere: got 14.696, expected 14.696
+  PASS  0 psia in psig: got -14.696, expected -14.696
+  PASS  100 psig in barg: got 6.8947573, expected 6.8947573
+  PASS  100 psig in bara: got 7.9080108, expected 7.9080108
+  PASS  1 atm in Torr: got 760, expected 760
+  PASS  100 psig in psia at 12.2 psia (high altitude): got 112.2, expected 112.2
+  PASS  100 psig in barg does not depend on altitude: got 6.8947573, expected 6.8947573
+  PASS  Below absolute zero is refused: got 1, expected 1
+  PASS  Below full vacuum is refused: got 1, expected 1
+
+NIST WebBook gas density: 36 of 36 passed, largest difference 0.0016 %
+  Source: NIST Chemistry WebBook, SRD 69, fluid properties (webbook.nist.gov/chemistry/fluid), values read 26 Dec 2026
+  PASS  Nitrogen at 32 °F, 1 atm, kg/m³: got 1.2503933, expected 1.25039
+  PASS  Nitrogen at 32 °F, 5 atm, kg/m³: got 6.2630637, expected 6.26303
+  PASS  Nitrogen at 60 °F, 1 atm, kg/m³: got 1.1828188, expected 1.18281
+  PASS  Nitrogen at 60 °F, 5 atm, kg/m³: got 5.9205549, expected 5.92052
+  PASS  Nitrogen at 70 °F, 1 atm, kg/m³: got 1.1604267, expected 1.16042
+  PASS  Nitrogen at 70 °F, 5 atm, kg/m³: got 5.8072621, expected 5.80723
+  PASS  Oxygen at 32 °F, 1 atm, kg/m³: got 1.4290117, expected 1.42903
+  PASS  Oxygen at 32 °F, 5 atm, kg/m³: got 7.1727124, expected 7.17282
+  PASS  Oxygen at 60 °F, 1 atm, kg/m³: got 1.3517283, expected 1.35175
+  PASS  Oxygen at 60 °F, 5 atm, kg/m³: got 6.7789938, expected 6.77909
+  PASS  Oxygen at 70 °F, 1 atm, kg/m³: got 1.3261208, expected 1.32614
+  PASS  Oxygen at 70 °F, 5 atm, kg/m³: got 6.6488155, expected 6.64891
+  PASS  Argon at 32 °F, 1 atm, kg/m³: got 1.7839662, expected 1.78396
+  PASS  Argon at 32 °F, 5 atm, kg/m³: got 8.9534351, expected 8.95338
+  PASS  Argon at 60 °F, 1 atm, kg/m³: got 1.6874993, expected 1.68749
+  PASS  Argon at 60 °F, 5 atm, kg/m³: got 8.4623057, expected 8.46226
+  PASS  Argon at 70 °F, 1 atm, kg/m³: got 1.6555348, expected 1.65553
+  PASS  Argon at 70 °F, 5 atm, kg/m³: got 8.2999023, expected 8.29985
+  PASS  Helium at 32 °F, 1 atm, kg/m³: got 0.17848111, expected 0.178481
+  PASS  Helium at 32 °F, 5 atm, kg/m³: got 0.89050942, expected 0.89051
+  PASS  Helium at 60 °F, 1 atm, kg/m³: got 0.16886978, expected 0.16887
+  PASS  Helium at 60 °F, 5 atm, kg/m³: got 0.84266016, expected 0.84266
+  PASS  Helium at 70 °F, 1 atm, kg/m³: got 0.16568329, expected 0.165683
+  PASS  Helium at 70 °F, 5 atm, kg/m³: got 0.82679392, expected 0.826794
+  PASS  Hydrogen at 32 °F, 1 atm, kg/m³: got 0.089882478, expected 0.0898825
+  PASS  Hydrogen at 32 °F, 5 atm, kg/m³: got 0.44829285, expected 0.448293
+  PASS  Hydrogen at 60 °F, 1 atm, kg/m³: got 0.085041128, expected 0.0850412
+  PASS  Hydrogen at 60 °F, 5 atm, kg/m³: got 0.42417755, expected 0.424178
+  PASS  Hydrogen at 70 °F, 1 atm, kg/m³: got 0.083436127, expected 0.0834362
+  PASS  Hydrogen at 70 °F, 5 atm, kg/m³: got 0.41618295, expected 0.416183
+  PASS  Carbon dioxide at 32 °F, 1 atm, kg/m³: got 1.976824, expected 1.97681
+  PASS  Carbon dioxide at 32 °F, 5 atm, kg/m³: got 10.167744, expected 10.1677
+  PASS  Carbon dioxide at 60 °F, 1 atm, kg/m³: got 1.868191, expected 1.86818
+  PASS  Carbon dioxide at 60 °F, 5 atm, kg/m³: got 9.5614143, expected 9.56136
+  PASS  Carbon dioxide at 70 °F, 1 atm, kg/m³: got 1.8322877, expected 1.83228
+  PASS  Carbon dioxide at 70 °F, 5 atm, kg/m³: got 9.3636891, expected 9.36364
+
+NIST WebBook saturated liquid: 50 of 50 passed, largest difference 0.0013 %
+  Source: NIST Chemistry WebBook, SRD 69, fluid properties (webbook.nist.gov/chemistry/fluid), values read 26 Dec 2026
+  PASS  Nitrogen saturated at 1.01089 bara, density kg/m³: got 806.17421, expected 806.174
+  PASS  Nitrogen saturated at 1.01089 bara, temperature K: got 77.33522, expected 77.3352
+  PASS  Nitrogen saturated at 2.00271 bara, density kg/m³: got 776.72989, expected 776.73
+  PASS  Nitrogen saturated at 2.00271 bara, temperature K: got 83.639343, expected 83.6393
+  PASS  Nitrogen saturated at 5.01808 bara, density kg/m³: got 723.54323, expected 723.543
+  PASS  Nitrogen saturated at 5.01808 bara, temperature K: got 94.041093, expected 94.0411
+  PASS  Nitrogen saturated at 9.97449 bara, density kg/m³: got 666.08664, expected 666.087
+  PASS  Nitrogen saturated at 9.97449 bara, temperature K: got 103.70741, expected 103.707
+  PASS  Oxygen saturated at 1.00463 bara, density kg/m³: got 1141.5772, expected 1141.58
+  PASS  Oxygen saturated at 1.00463 bara, temperature K: got 90.106176, expected 90.1061
+  PASS  Oxygen saturated at 2.00946 bara, density kg/m³: got 1105.1253, expected 1105.13
+  PASS  Oxygen saturated at 2.00946 bara, temperature K: got 97.288553, expected 97.2886
+  PASS  Oxygen saturated at 5.00271 bara, density kg/m³: got 1042.3216, expected 1042.32
+  PASS  Oxygen saturated at 5.00271 bara, temperature K: got 108.81383, expected 108.814
+  PASS  Oxygen saturated at 10.0291 bara, density kg/m³: got 976.01099, expected 976.011
+  PASS  Oxygen saturated at 10.0291 bara, temperature K: got 119.67097, expected 119.671
+  PASS  Argon saturated at 1.00889 bara, density kg/m³: got 1395.6467, expected 1395.65
+  PASS  Argon saturated at 1.00889 bara, temperature K: got 87.261327, expected 87.2613
+  PASS  Argon saturated at 1.99891 bara, density kg/m³: got 1351.4027, expected 1351.4
+  PASS  Argon saturated at 1.99891 bara, temperature K: got 94.283826, expected 94.2839
+  PASS  Argon saturated at 4.98717 bara, density kg/m³: got 1273.7001, expected 1273.7
+  PASS  Argon saturated at 4.98717 bara, temperature K: got 105.76513, expected 105.765
+  PASS  Argon saturated at 9.98803 bara, density kg/m³: got 1191.4625, expected 1191.46
+  PASS  Argon saturated at 9.98803 bara, temperature K: got 116.57763, expected 116.578
+  PASS  Helium saturated at 0.499411 bara, density kg/m³: got 135.27849, expected 135.279
+  PASS  Helium saturated at 0.499411 bara, temperature K: got 3.5502177, expected 3.55022
+  PASS  Helium saturated at 1.01377 bara, density kg/m³: got 124.65847, expected 124.659
+  PASS  Helium saturated at 1.01377 bara, temperature K: got 4.2243532, expected 4.22435
+  PASS  Helium saturated at 1.4997 bara, density kg/m³: got 113.80689, expected 113.807
+  PASS  Helium saturated at 1.4997 bara, temperature K: got 4.6670624, expected 4.66706
+  PASS  Helium saturated at 1.89991 bara, density kg/m³: got 102.16991, expected 102.169
+  PASS  Helium saturated at 1.89991 bara, temperature K: got 4.9588523, expected 4.95885
+  PASS  Parahydrogen saturated at 1.01504 bara, density kg/m³: got 70.821293, expected 70.8213
+  PASS  Parahydrogen saturated at 1.01504 bara, temperature K: got 20.277207, expected 20.2772
+  PASS  Parahydrogen saturated at 1.99736 bara, density kg/m³: got 67.700039, expected 67.7
+  PASS  Parahydrogen saturated at 1.99736 bara, temperature K: got 22.796593, expected 22.7966
+  PASS  Parahydrogen saturated at 4.99054 bara, density kg/m³: got 60.810076, expected 60.8101
+  PASS  Parahydrogen saturated at 4.99054 bara, temperature K: got 27.101913, expected 27.1019
+  PASS  Parahydrogen saturated at 10.0053 bara, density kg/m³: got 49.635561, expected 49.6349
+  PASS  Parahydrogen saturated at 10.0053 bara, temperature K: got 31.247774, expected 31.2478
+  PASS  Carbon dioxide saturated at 6.01483 bara, density kg/m³: got 1165.799, expected 1165.8
+  PASS  Carbon dioxide saturated at 6.01483 bara, temperature K: got 220.09349, expected 220.093
+  PASS  Carbon dioxide saturated at 10.0183 bara, density kg/m³: got 1116.7088, expected 1116.71
+  PASS  Carbon dioxide saturated at 10.0183 bara, temperature K: got 233.07783, expected 233.078
+  PASS  Carbon dioxide saturated at 21.6619 bara, density kg/m³: got 1017.0085, expected 1017.01
+  PASS  Carbon dioxide saturated at 21.6619 bara, temperature K: got 256.27505, expected 256.275
+  PASS  Carbon dioxide saturated at 40.0012 bara, density kg/m³: got 894.03835, expected 894.038
+  PASS  Carbon dioxide saturated at 40.0012 bara, temperature K: got 278.4509, expected 278.451
+  PASS  Carbon dioxide saturated at 59.9371 bara, density kg/m³: got 751.57842, expected 751.573
+  PASS  Carbon dioxide saturated at 59.9371 bara, temperature K: got 295.08284, expected 295.083
+
+Published gas tables: 33 of 33 passed, largest difference 0.66 %
+  Source: Airgas MCM-562, Converting Units of Measure for Gas, 2023
+  Source: 2021 Seattle Fire Code, Appendix G, Table G101.2
+  PASS  1 gal liquid nitrogen in SCF: got 92.860189, expected 93.11
+  PASS  1 gal liquid nitrogen in Nm³: got 2.4403215, expected 2.447
+  PASS  1 gal liquid nitrogen in lb: got 6.7271007, expected 6.745
+  PASS  1 gal liquid nitrogen in kg: got 3.0513615, expected 3.06
+  PASS  1 gal liquid oxygen in SCF: got 115.03626, expected 115.1
+  PASS  1 gal liquid oxygen in Nm³: got 3.0229324, expected 3.025
+  PASS  1 gal liquid oxygen in lb: got 9.5235419, expected 9.527
+  PASS  1 gal liquid oxygen in kg: got 4.319806, expected 4.3214
+  PASS  1 gal liquid argon in SCF: got 112.67448, expected 112.48
+  PASS  1 gal liquid argon in Nm³: got 2.9608995, expected 2.9558
+  PASS  1 gal liquid argon in lb: got 11.645136, expected 11.63
+  PASS  1 gal liquid argon in kg: got 5.2821447, expected 5.2753
+  PASS  1 gal liquid helium in SCF: got 100.58829, expected 100.803
+  PASS  1 gal liquid helium in Nm³: got 2.6441148, expected 2.64992
+  PASS  1 gal liquid helium in lb: got 1.0404155, expected 1.0423
+  PASS  1 gal liquid helium in kg: got 0.47192454, expected 0.47278
+  PASS  1 gal liquid hydrogen in SCF: got 113.4797, expected 113.381
+  PASS  1 gal liquid hydrogen in Nm³: got 2.9829342, expected 2.98057
+  PASS  1 gal liquid hydrogen in lb: got 0.59108913, expected 0.5906
+  PASS  1 gal liquid hydrogen in kg: got 0.26811352, expected 0.2679
+  PASS  1 gal liquid CO₂ at 21.42 atm in SCF: got 74.176551, expected 74.039
+  PASS  1 gal liquid CO₂ at 21.42 atm in lb: got 8.4847876, expected 8.47
+  PASS  1 gal liquid CO₂ at 21.42 atm in kg: got 3.8486349, expected 3.8419
+  PASS  1 lb argon in SCF: got 9.6756694, expected 9.67
+  PASS  1 gal liquid argon in SCF (Seattle): got 112.67448, expected 112.45
+  PASS  1 lb helium in SCF: got 96.680886, expected 96.72
+  PASS  1 gal liquid helium in SCF (Seattle): got 100.58829, expected 100.82
+  PASS  1 lb hydrogen in SCF: got 191.98407, expected 191.96
+  PASS  1 gal liquid hydrogen in SCF (Seattle): got 113.4797, expected 113.37
+  PASS  1 lb oxygen in SCF: got 12.079146, expected 12
+  PASS  1 gal liquid oxygen in SCF (Seattle): got 115.03626, expected 115.05
+  PASS  1 lb nitrogen in SCF: got 13.803895, expected 13.8
+  PASS  1 gal liquid nitrogen in SCF (Seattle): got 92.860189, expected 93.11
+
+Internal checks: 19 of 19 passed
+  PASS  Every unit pair converts there and back (worst error): got 3.6635583e-11, expected 0
+  PASS  Ideal nitrogen at 0 °C, 1 atm = M ÷ 22.413 97 L/mol: got 1.2498223, expected 1.2498223
+  PASS  60 °F gas is denser than 70 °F gas by the ratio of absolute temperatures (ideal): got 1.019243, expected 1.019243
+  PASS  CO₂ liquid at 1 atm is refused: got 1, expected 1
+  PASS  Liquid above the critical pressure is refused: got 1, expected 1
+  PASS  Reads 1,234.5: got 1234.5, expected 1234.5
+  PASS  Reads 1,5 as 1.5 where comma is the decimal mark: got 1.5, expected 1.5
+  PASS  Refuses 1,5 where comma groups thousands: got 1, expected 1
+  PASS  Reads -1.2e-3: got -0.0012, expected -0.0012
+  PASS  0.45359237 to 5 significant figures gives "0.45359": got 1, expected 1
+  PASS  1234567 to 5 significant figures gives "1,234,600": got 1, expected 1
+  PASS  999999.9 to 5 significant figures gives "1,000,000": got 1, expected 1
+  PASS  0.00001234 to 3 significant figures gives "1.23 × 10⁻⁵": got 1, expected 1
+  PASS  Search "psig to barg" gives "pressure psig barg": got 1, expected 1
+  PASS  Search "5 in to mm" gives "length in mm 5": got 1, expected 1
+  PASS  Search "LIN gal to SCF" gives "gas lgal scf N2": got 1, expected 1
+  PASS  Search "250 lb co2 to scf" gives "gas glb scf CO2 250": got 1, expected 1
+  PASS  Search "btu/hr-ft2-f to w/m2-k" gives "htc btu_hft2f w_m2k": got 1, expected 1
+  PASS  Search "viscosity" gives "dynvisc": got 1, expected 1
+
+Website package: 8 of 8 passed
+  PASS  Every file in the offline list exists: got yes, expected yes
+  PASS  Every app file is in the offline list: got yes, expected yes
+  PASS  Manifest paths are relative and icons exist: got yes, expected yes
+  PASS  index.html loads only relative files that exist: got yes, expected yes
+  PASS  Styles load nothing from the internet: got yes, expected yes
+  PASS  Scripts contain no fetch to outside addresses: got yes, expected yes
+  PASS  Security policy blocks outside requests: got yes, expected yes
+  PASS  Release version is set: got yes, expected yes
+
+252 of 252 checks passed.
